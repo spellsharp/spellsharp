@@ -13,8 +13,8 @@
 </p>
 
 I'm a deep learning researcher at [**Maitri-Labs**](https://maitri-labs.ai) (Amrita Hospital, Kochi).
-I build medical imaging models on small, clinician-labelled datasets, and I care about
-calibration and failure cases as much as accuracy.
+I build medical imaging models for problems where expert labels are scarce and mistakes are
+costly, so I care about calibration and failure cases as much as accuracy.
 
 Prev: Google Summer of Code 2025 [@deepchem](https://github.com/deepchem) · Contributor,
 MONAI Ultrasound Working Group [@Project-MONAI](https://github.com/Project-MONAI) · Alumni, [amFOSS](https://amfoss.in)
