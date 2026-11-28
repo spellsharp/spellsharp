@@ -65,7 +65,7 @@ MONAI Ultrasound Working Group [@Project-MONAI](https://github.com/Project-MONAI
   </tr>
 </table>
 
-## ✦ Publications
+## ✦ Selected Publications
 
 - **CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination**<br /><sub>arXiv preprint, 2026 · [arXiv](https://arxiv.org/abs/2611.33775) · [Code](https://github.com/Maitri-Labs-Amrita/CHD-Bench)</sub>
 - **Beyond In-Distribution Metrics: A Systematic Out-of-Distribution Evaluation of Congenital Heart Disease Segmentation**<br /><sub>STACOM Workshop, MICCAI 2026 · equal contribution · [arXiv](https://arxiv.org/abs/2609.17068)</sub>
