@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Shrisharanyan Vasu. Deep learning researcher, medical imaging, Maitri-Labs.">
+<style>
+  .trace { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 4.5s ease-out backwards; }
+  .fade  { animation: in 1.2s ease-out backwards; }
+  .d1 { animation-delay: .15s; } .d2 { animation-delay: .45s; } .d3 { animation-delay: .8s; }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes in { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .trace, .fade { animation: none; } .pulse { display: none; } }
+</style>
+<defs>
+  <linearGradient id="fadeR" x1="0" x2="1">
+    <stop offset="0" stop-color="#0e0f10" stop-opacity="1"/>
+    <stop offset=".38" stop-color="#0e0f10" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<rect width="1280" height="340" rx="18" fill="#0e0f10"/>
+<g stroke="rgba(236,236,234,0.10)" stroke-width="1"><line x1="40" y1="0" x2="40" y2="340" /><line x1="80" y1="0" x2="80" y2="340" /><line x1="120" y1="0" x2="120" y2="340" /><line x1="160" y1="0" x2="160" y2="340" /><line x1="200" y1="0" x2="200" y2="340" /><line x1="240" y1="0" x2="240" y2="340" /><line x1="280" y1="0" x2="280" y2="340" /><line x1="320" y1="0" x2="320" y2="340" /><line x1="360" y1="0" x2="360" y2="340" /><line x1="400" y1="0" x2="400" y2="340" /><line x1="440" y1="0" x2="440" y2="340" /><line x1="480" y1="0" x2="480" y2="340" /><line x1="520" y1="0" x2="520" y2="340" /><line x1="560" y1="0" x2="560" y2="340" /><line x1="600" y1="0" x2="600" y2="340" /><line x1="640" y1="0" x2="640" y2="340" /><line x1="680" y1="0" x2="680" y2="340" /><line x1="720" y1="0" x2="720" y2="340" /><line x1="760" y1="0" x2="760" y2="340" /><line x1="800" y1="0" x2="800" y2="340" /><line x1="840" y1="0" x2="840" y2="340" /><line x1="880" y1="0" x2="880" y2="340" /><line x1="920" y1="0" x2="920" y2="340" /><line x1="960" y1="0" x2="960" y2="340" /><line x1="1000" y1="0" x2="1000" y2="340" /><line x1="1040" y1="0" x2="1040" y2="340" /><line x1="1080" y1="0" x2="1080" y2="340" /><line x1="1120" y1="0" x2="1120" y2="340" /><line x1="1160" y1="0" x2="1160" y2="340" /><line x1="1200" y1="0" x2="1200" y2="340" /><line x1="1240" y1="0" x2="1240" y2="340" /><line x1="0" y1="20" x2="1280" y2="20" /><line x1="0" y1="60" x2="1280" y2="60" /><line x1="0" y1="100" x2="1280" y2="100" /><line x1="0" y1="140" x2="1280" y2="140" /><line x1="0" y1="180" x2="1280" y2="180" /><line x1="0" y1="220" x2="1280" y2="220" /><line x1="0" y1="260" x2="1280" y2="260" /><line x1="0" y1="300" x2="1280" y2="300" /></g>
+<rect width="1280" height="340" rx="18" fill="url(#fadeR)"/>
+<path pathLength="1" d="M0,300 L40,300 L70,300 Q80,286 90,300 L106,300 L112,310 L122,238 L132,322 L139,300 L160,300 Q178,276 196,300 L240,300 L270,300 Q280,286 290,300 L306,300 L312,310 L322,238 L332,322 L339,300 L360,300 Q378,276 396,300 L440,300 L470,300 Q480,286 490,300 L506,300 L512,310 L522,238 L532,322 L539,300 L560,300 Q578,276 596,300 L640,300 L670,300 Q680,286 690,300 L706,300 L712,310 L722,238 L732,322 L739,300 L760,300 Q778,276 796,300 L840,300 L870,300 Q880,286 890,300 L906,300 L912,310 L922,238 L932,322 L939,300 L960,300 Q978,276 996,300 L1040,300 L1070,300 Q1080,286 1090,300 L1106,300 L1112,310 L1122,238 L1132,322 L1139,300 L1160,300 Q1178,276 1196,300 L1240,300 L1280,300" fill="none" stroke="rgba(95,189,176,0.22)" stroke-width="7" stroke-linejoin="round" filter="url(#glow)" class="trace"/>
+<path id="ecg" pathLength="1" d="M0,300 L40,300 L70,300 Q80,286 90,300 L106,300 L112,310 L122,238 L132,322 L139,300 L160,300 Q178,276 196,300 L240,300 L270,300 Q280,286 290,300 L306,300 L312,310 L322,238 L332,322 L339,300 L360,300 Q378,276 396,300 L440,300 L470,300 Q480,286 490,300 L506,300 L512,310 L522,238 L532,322 L539,300 L560,300 Q578,276 596,300 L640,300 L670,300 Q680,286 690,300 L706,300 L712,310 L722,238 L732,322 L739,300 L760,300 Q778,276 796,300 L840,300 L870,300 Q880,286 890,300 L906,300 L912,310 L922,238 L932,322 L939,300 L960,300 Q978,276 996,300 L1040,300 L1070,300 Q1080,286 1090,300 L1106,300 L1112,310 L1122,238 L1132,322 L1139,300 L1160,300 Q1178,276 1196,300 L1240,300 L1280,300" fill="none" stroke="#5fbdb0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" class="trace"/>
+<circle class="pulse" r="5" fill="#5fbdb0">
+  <animateMotion dur="6s" begin="0s" repeatCount="indefinite" rotate="auto"><mpath href="#ecg"/></animateMotion>
+</circle>
+<circle class="pulse" r="12" fill="rgba(95,189,176,0.22)" filter="url(#glow)">
+  <animateMotion dur="6s" begin="0s" repeatCount="indefinite"><mpath href="#ecg"/></animateMotion>
+</circle>
+<g class="fade d1"><circle cx="64" cy="76" r="5" fill="#5fbdb0"/>
+<text x="80" y="82" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="2.4" fill="#a3a39d">MAITRI-LABS · AMRITA HOSPITAL, KOCHI</text></g>
+<text class="fade d2" x="60" y="160" font-family="Newsreader, 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="68" font-weight="500" letter-spacing="-1" fill="#ececea">Shrisharanyan Vasu</text>
+<text class="fade d3" x="62" y="206" font-family="Newsreader, 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#a3a39d">Deep learning for medical imaging, and the open-source tools behind it.</text>
+</svg>
