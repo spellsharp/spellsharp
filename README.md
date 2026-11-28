@@ -73,13 +73,11 @@ MONAI Ultrasound Working Group [@Project-MONAI](https://github.com/Project-MONAI
 
 ## ✦ Toolkit
 
-<p>
-  <img src="https://raw.githubusercontent.com/Project-MONAI/MONAI/dev/docs/images/MONAI-logo-color.png" alt="MONAI" height="40" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/Slicer/Slicer/main/Applications/SlicerApp/Resources/Icons/XXLarge/Slicer-DesktopIcon.png" alt="3D Slicer" height="40" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=py,pytorch,linux,docker,react&theme=light" alt="Python, PyTorch, Linux, Docker, React" height="40" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/toolkit-light.svg" />
+  <img alt="MONAI, 3D Slicer, Python, PyTorch, Linux, Docker, React" src="./assets/toolkit-light.svg" height="48" />
+</picture>
 
 <br />
 
